@@ -8,10 +8,10 @@ listen_port=8080
 # auto: number of cpu cores, or more than 0 as desired
 # increasing the count increases memory usage
 worker_threads=1
-    
+
 # base api url /{base_url}/routes
 base_url="backend"
-    
+
 # ipinfo.io API key, If the api-key works, the priority is with the api, if not with the offline database
 ipinfo_api_key=""
 
@@ -20,6 +20,9 @@ assets_path="./assets" # Write without suffix separator
 
 # password for logging into statistics page, fill this to enable stats page
 stats_password=""
+
+# redact IP addresses
+redact_ip_addresses=false
 
 # database config for : mysql, postgres, sqlite, memory, or disable by write none
 # after restarting the service, the in-memory database is reset
