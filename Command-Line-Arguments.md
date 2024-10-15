@@ -23,6 +23,8 @@ Options:
           Specify the password for logging into statistics page
       --redact-ips <redact-ips>
           Redact IP addresses [possible values: true, false]
+      --result-image-theme <result-image-theme>
+          Specify telemetry result image theme : light, dark
       --database-type <database-type>
           Specify the database type : mysql, postgres, sqlite, memory
       --database-hostname <database-hostname>
