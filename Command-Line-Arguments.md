@@ -21,6 +21,8 @@ Options:
           Specify the directory of speedtest web frontend
       --stats-password <stats-password>
           Specify the password for logging into statistics page
+      --redact-ips <redact-ips>
+          Redact IP addresses [possible values: true, false]
       --database-type <database-type>
           Specify the database type : mysql, postgres, sqlite, memory
       --database-hostname <database-hostname>
