@@ -8,6 +8,31 @@
     - Copy `setup_systemd.sh` on linux or `setup_sc_win.bat` on windows system in extracted folder.
     - Run the script file to setup as service
 
+### Deb packages (for easier use in Debian based Linuxes)
+
+1. Download the deb package file from the [releases](https://github.com/librespeed/speedtest-rust/releases/) page.
+2. Install it.
+3. Enable systemd service:
+
+    ```sh
+    $ sudo systemctl enable librespeed-rs.service
+    ```
+
+4. Edit configs file:
+
+    ```sh
+    $ sudo nano /var/lib/librespeed-rs/configs.toml
+    ```
+
+5. User systemd to easy manage librespeed service:
+
+    ```sh
+    $ sudo service librespeed-rs start
+    $ sudo service librespeed-rs stop
+    $ sudo service librespeed-rs status
+    # and more ...
+    ```
+
 ### Build with docker
 
 1. Install docker and docker-compose. 
