@@ -15,7 +15,7 @@
 3. Enable systemd service:
 
     ```sh
-    $ sudo systemctl enable librespeed-rs.service
+    $ sudo systemctl enable speedtest_rs.service
     ```
 
 4. Edit configs file:
@@ -27,9 +27,9 @@
 5. User systemd to easy manage librespeed service:
 
     ```sh
-    $ sudo service librespeed-rs start
-    $ sudo service librespeed-rs stop
-    $ sudo service librespeed-rs status
+    $ sudo service speedtest_rs start
+    $ sudo service speedtest_rs stop
+    $ sudo service speedtest_rs status
     # and more ...
     ```
 
